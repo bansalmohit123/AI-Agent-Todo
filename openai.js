@@ -9,6 +9,7 @@ dotenv.config();
 const client = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
 async function getAllTodos() {
+  console.log("Fetching all todos from the database...");
   return await db.select().from(todosTable);
 }
 
